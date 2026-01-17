@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo da Memória Ysseneg</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Jogo da Memória Ysseneg</h1>
+
+<div class="info">
+    <p>⏱ Tempo: <span id="timer">0</span>s</p>
+    <p>🎯 Tentativas: <span id="moves">0</span></p>
+</div>
+
+<div id="game-board"></div>
+
+<!-- COMEÇA ESCONDIDO -->
+<div id="victory-screen" class="hidden">
+    <h2>🎉 Parabéns! Você venceu!</h2>
+    <p>Tempo: <span id="final-time"></span>s</p>
+    <p>Tentativas: <span id="final-moves"></span></p>
+    <button id="restart-btn">Jogar novamente</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
